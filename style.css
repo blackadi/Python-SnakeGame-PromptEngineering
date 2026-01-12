@@ -1,0 +1,164 @@
+/* ============================================
+   SNAKE GAME - STYLESHEET
+   ============================================
+   This file controls all visual styling.
+   Modify colors, sizes, and layouts here.
+   ============================================ */
+
+/* ============================================
+   GLOBAL STYLES
+   ============================================ */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    /* CUSTOMIZATION: Change background gradient colors here */
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    font-family: 'Arial', sans-serif;
+    color: white;
+}
+
+/* ============================================
+   MAIN CONTAINER
+   ============================================ */
+.container {
+    text-align: center;
+    /* CUSTOMIZATION: Adjust container transparency and blur */
+    background: rgba(255, 255, 255, 0.1);
+    padding: 30px;
+    border-radius: 20px;
+    backdrop-filter: blur(10px);
+    box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.37);
+}
+
+/* ============================================
+   TITLE
+   ============================================ */
+h1 {
+    margin-bottom: 20px;
+    /* CUSTOMIZATION: Change title size */
+    font-size: 3em;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+}
+
+/* ============================================
+   SCORE BOARD
+   ============================================ */
+#scoreBoard {
+    /* CUSTOMIZATION: Adjust score display size and colors */
+    font-size: 1.5em;
+    margin-bottom: 20px;
+    padding: 15px 30px;
+    background: rgba(255, 255, 255, 0.2);
+    border-radius: 10px;
+    display: block;
+    width: fit-content;
+    margin-left: auto;
+    margin-right: auto;
+    font-weight: bold;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}
+
+/* ============================================
+   GAME CANVAS
+   ============================================ */
+#gameCanvas {
+    /* CUSTOMIZATION: Change canvas border and shadow */
+    border: 3px solid white;
+    border-radius: 10px;
+    box-shadow: 0 0 20px rgba(0,0,0,0.3);
+    /* CUSTOMIZATION: Change game background color */
+    background: #1a1a1a;
+}
+
+/* ============================================
+   GAME OVER SCREEN
+   ============================================ */
+#gameOverScreen {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    display: none;
+    /* CUSTOMIZATION: Change overlay background and opacity */
+    background: rgba(0, 0, 0, 0.9);
+    padding: 40px;
+    border-radius: 15px;
+    text-align: center;
+    z-index: 1000;
+    /* CUSTOMIZATION: Change border color */
+    border: 3px solid #ff4757;
+}
+
+#gameOverScreen.show {
+    display: block;
+}
+
+#gameOverScreen h2 {
+    /* CUSTOMIZATION: Change game over text size and color */
+    font-size: 3em;
+    color: #ff4757;
+    margin-bottom: 20px;
+}
+
+#finalScore {
+    font-size: 2em;
+    margin-bottom: 20px;
+}
+
+/* ============================================
+   RESTART BUTTON
+   ============================================ */
+button {
+    font-size: 1.2em;
+    padding: 15px 40px;
+    /* CUSTOMIZATION: Change button gradient colors */
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: transform 0.2s, box-shadow 0.2s;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+}
+
+button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(0,0,0,0.4);
+}
+
+button:active {
+    transform: translateY(0);
+}
+
+/* ============================================
+   CONTROLS INFO
+   ============================================ */
+.controls {
+    margin-top: 20px;
+    font-size: 0.9em;
+    opacity: 0.8;
+}
+
+/* ============================================
+   RESPONSIVE DESIGN - MOBILE
+   ============================================ */
+@media (max-width: 650px) {
+    #gameCanvas {
+        /* CUSTOMIZATION: Adjust mobile canvas size */
+        width: 90vw;
+        height: 90vw;
+    }
+    
+    h1 {
+        font-size: 2em;
+    }
+}
